@@ -1,16 +1,135 @@
 {
-  "fetchedAt": "2026-12-07T07:24:33.798Z",
+  "fetchedAt": "2026-12-07T21:36:40.414Z",
   "posts": [
     {
-      "id": "1321414",
-      "name": "Mira",
-      "tagline": "The agent workspace for builders who can't stop shipping",
-      "url": "https://www.producthunt.com/products/mirasim?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 311,
-      "commentsCount": 30,
-      "createdAt": "2026-12-06T08:01:00Z",
+      "id": "1341842",
+      "name": "Featurebase",
+      "tagline": "All your customer-facing tools in one place",
+      "url": "https://www.producthunt.com/products/featurebase?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 227,
+      "commentsCount": 81,
+      "createdAt": "2026-12-07T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/005b42d1-6f96-4392-aaec-6826ef8287be.png?auto=format"
+        "url": "https://ph-files.imgix.net/24d110ef-3a61-4027-8e14-a75a1d418bd8.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Customer Success"
+            }
+          },
+          {
+            "node": {
+              "name": "Customer Communication"
+            }
+          },
+          {
+            "node": {
+              "name": "SaaS"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1340596",
+      "name": "Gemini 4 Live & Live Translate",
+      "tagline": "Faster live voice AI and speech translation in 70+ languages",
+      "url": "https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 194,
+      "commentsCount": 4,
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/cbbd23c6-d5c9-4b6e-98f3-658bb65f4598.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1335159",
+      "name": "OpenPencil",
+      "tagline": "Open-source, self-hostable Figma-compatible design workspace",
+      "url": "https://www.producthunt.com/products/openpencil-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 172,
+      "commentsCount": 10,
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/ad40c452-af85-4d51-bf50-9a7ae55e8dbd.svg?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Design Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "Open Source"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          },
+          {
+            "node": {
+              "name": "GitHub"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1336386",
+      "name": "Human Context MCP",
+      "tagline": "Insights & icebreakers for every contact from Socialprofiler",
+      "url": "https://www.producthunt.com/products/socialprofiler?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 149,
+      "commentsCount": 33,
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/f90a7d28-9ba3-4ef8-871c-c80f04d6bb07.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Email"
+            }
+          },
+          {
+            "node": {
+              "name": "Sales"
+            }
+          },
+          {
+            "node": {
+              "name": "Meetings"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1303551",
+      "name": "axel.md",
+      "tagline": "Agent orchestration in the terminal, designed for Rex",
+      "url": "https://www.producthunt.com/products/axel-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 131,
+      "commentsCount": 10,
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/40ecc540-fab2-49a2-8032-a8f2dc53de49.png?auto=format"
       },
       "topics": {
         "edges": [
@@ -21,7 +140,95 @@
           },
           {
             "node": {
+              "name": "Open Source"
+            }
+          },
+          {
+            "node": {
               "name": "Developer Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "GitHub"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1345497",
+      "name": "Motn 2.0",
+      "tagline": "Make video ads in Claude & ChatGPT, edit them on a canvas",
+      "url": "https://www.producthunt.com/products/motn-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 108,
+      "commentsCount": 21,
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/launch-image-uploads/41815a34-72c7-4878-ad05-32d3f9466c63/5b7771604fc0da75dba18143329d7d0210adec6fb2a84cec235ccb7dc667c0e8.gif?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Marketing"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          },
+          {
+            "node": {
+              "name": "Video"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1340510",
+      "name": "SubQ Savant",
+      "tagline": "A 4M-token reasoning model for long documents and code",
+      "url": "https://www.producthunt.com/products/subq-savant?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 102,
+      "commentsCount": 4,
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/74e8cf39-0f18-4406-ba39-54bc7b752944.jpeg?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1346193",
+      "name": "Index for Mac",
+      "tagline": "A Finder that finds things for you",
+      "url": "https://www.producthunt.com/products/unite-for-macos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 88,
+      "commentsCount": 4,
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/fb1e7051-9288-4e50-8a2a-568542687f19.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Mac"
+            }
+          },
+          {
+            "node": {
+              "name": "Productivity"
             }
           },
           {
@@ -33,15 +240,304 @@
       }
     },
     {
-      "id": "1319582",
-      "name": "Ultramock",
-      "tagline": "The design tool for creating premium product visuals",
-      "url": "https://www.producthunt.com/products/ultramock?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 267,
-      "commentsCount": 37,
-      "createdAt": "2026-12-06T08:01:00Z",
+      "id": "1340495",
+      "name": "Postproxy Ads",
+      "tagline": "Boost posts and run ad campaigns via API or your agent",
+      "url": "https://www.producthunt.com/products/postproxy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 88,
+      "commentsCount": 9,
+      "createdAt": "2026-12-07T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/bcd58a9c-f0d1-4237-97f2-7deabc3045b3.png?auto=format"
+        "url": "https://ph-files.imgix.net/a8244f12-37e3-4e09-80b4-50c2ba47320d.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "API"
+            }
+          },
+          {
+            "node": {
+              "name": "Advertising"
+            }
+          },
+          {
+            "node": {
+              "name": "Developer Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "GitHub"
+            }
+          },
+          {
+            "node": {
+              "name": "YouTube"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1345959",
+      "name": "Morrow - Company Brain / Company OS",
+      "tagline": "One brain for your company's people and AI agents",
+      "url": "https://www.producthunt.com/products/morrow-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 86,
+      "commentsCount": 6,
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/a32da223-c034-4907-8b6f-a63489861f61.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Productivity"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          },
+          {
+            "node": {
+              "name": "Business"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1336939",
+      "name": "Refgrow 3.0",
+      "tagline": "Turn your users into affiliates, inside your app",
+      "url": "https://www.producthunt.com/products/refgrow?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 82,
+      "commentsCount": 11,
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/9cda1ee8-06d0-438f-a39e-952317666007.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Marketing"
+            }
+          },
+          {
+            "node": {
+              "name": "SaaS"
+            }
+          },
+          {
+            "node": {
+              "name": "Developer Tools"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1339401",
+      "name": "Cruise",
+      "tagline": "Open-source software factory: from ticket to reviewed PR",
+      "url": "https://www.producthunt.com/products/cruise-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 82,
+      "commentsCount": 11,
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/launch-image-uploads/f1b49031-9738-439c-9167-6d76964c7362/f25760f7643e1d8a8fdec2226965809cc5984abef8d4f1974371585da4b00bee.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Open Source"
+            }
+          },
+          {
+            "node": {
+              "name": "Developer Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          },
+          {
+            "node": {
+              "name": "GitHub"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1341048",
+      "name": "Alesia",
+      "tagline": "On-device AI Firewall for Agents, Data & Shadow AI",
+      "url": "https://www.producthunt.com/products/alesia?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 80,
+      "commentsCount": 11,
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/c8500106-1b19-427a-8fab-807856e4dedd.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Developer Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          },
+          {
+            "node": {
+              "name": "Security"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1331833",
+      "name": "JetBrains Air in IDEs",
+      "tagline": "Use your agents. Keep your IDE.",
+      "url": "https://www.producthunt.com/products/jetbrains?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 80,
+      "commentsCount": 7,
+      "createdAt": "2026-12-07T08:00:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/launch-image-uploads/91185653-b76b-4c50-bf3e-c2ff0845f850/6c2ad6dfddeb3c6e0cff6f3615a56da7e01508248cb5175496e1a4c51e4f545a.webp?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Developer Tools"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1346700",
+      "name": "Miga",
+      "tagline": "Turn TikTok and Instagram recipes into real recipes",
+      "url": "https://www.producthunt.com/products/miga?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 74,
+      "commentsCount": 9,
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/b4401100-a893-4c7a-abed-1926620b4190.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "iOS"
+            }
+          },
+          {
+            "node": {
+              "name": "Cooking"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1346337",
+      "name": "Virtual Audio Cable",
+      "tagline": "Record, route and mix audio between Windows apps",
+      "url": "https://www.producthunt.com/products/virtual-audio-cable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 73,
+      "commentsCount": 1,
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/cf8d4715-9380-4fe5-ba8d-3d8e8853d40d.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Windows"
+            }
+          },
+          {
+            "node": {
+              "name": "Music"
+            }
+          },
+          {
+            "node": {
+              "name": "Audio"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1346519",
+      "name": "Opaline",
+      "tagline": "Local analytics for Claude Code, Codex and Antigravity",
+      "url": "https://www.producthunt.com/products/rudel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 72,
+      "commentsCount": 9,
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/15465b6c-c07b-4753-923e-8c72b94e44e2.jpeg?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Open Source"
+            }
+          },
+          {
+            "node": {
+              "name": "Developer Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          },
+          {
+            "node": {
+              "name": "GitHub"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1340730",
+      "name": "Xtensio for Claude and ChatGPT",
+      "tagline": "AI researches, writes, designs. Team edits. Client says yes.",
+      "url": "https://www.producthunt.com/products/xtensio?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 71,
+      "commentsCount": 8,
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/9ecb332f-e8f0-470e-8c2c-7cbd881b7818.png?auto=format"
       },
       "topics": {
         "edges": [
@@ -57,92 +553,25 @@
           },
           {
             "node": {
-              "name": "Marketing"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1338542",
-      "name": "2026 Year in Code",
-      "tagline": "Your coding year summarized with GitHub Wrapped",
-      "url": "https://www.producthunt.com/products/2026-year-in-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 261,
-      "commentsCount": 12,
-      "createdAt": "2026-12-06T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/6f6fb48a-b3a1-4aef-a987-ed1240897341.svg?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Developer Tools"
-            }
-          },
-          {
-            "node": {
-              "name": "GitHub"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1343080",
-      "name": "PandaProbe",
-      "tagline": "Help your agents make fewer mistakes.",
-      "url": "https://www.producthunt.com/products/pandaprobe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 232,
-      "commentsCount": 46,
-      "createdAt": "2026-12-06T08:00:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/f5339686-1109-41f4-b263-628fb64ebad6.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Open Source"
-            }
-          },
-          {
-            "node": {
-              "name": "Developer Tools"
-            }
-          },
-          {
-            "node": {
               "name": "Artificial Intelligence"
             }
-          },
-          {
-            "node": {
-              "name": "GitHub"
-            }
           }
         ]
       }
     },
     {
-      "id": "1343135",
-      "name": "Rex by Superlogical",
-      "tagline": "The magical, modern terminal",
-      "url": "https://www.producthunt.com/products/superlogical?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 138,
-      "commentsCount": 4,
-      "createdAt": "2026-12-06T08:01:00Z",
+      "id": "1343753",
+      "name": "numen",
+      "tagline": "A proactive AI assistant without an app",
+      "url": "https://www.producthunt.com/products/numen-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 71,
+      "commentsCount": 8,
+      "createdAt": "2026-12-07T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/f516a911-07f6-4f8e-a58d-eba1431605f2.webp?auto=format"
+        "url": "https://ph-files.imgix.net/launch-image-uploads/71603b62-fc39-4b76-8f1d-2c6f80e59009/3b06143563958d8f15766a9b44e13cd6e19d4d6f14b142d538ba48d675ddfaaf.jpeg?auto=format"
       },
       "topics": {
         "edges": [
-          {
-            "node": {
-              "name": "iOS"
-            }
-          },
           {
             "node": {
               "name": "Mac"
@@ -150,462 +579,48 @@
           },
           {
             "node": {
-              "name": "Developer Tools"
+              "name": "Productivity"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
             }
           }
         ]
       }
     },
     {
-      "id": "1345312",
-      "name": "Spyfolio",
-      "tagline": "SaaS competitor analysis with 48-hour email updates",
-      "url": "https://www.producthunt.com/products/spyfolio?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 130,
-      "commentsCount": 22,
-      "createdAt": "2026-12-06T08:01:00Z",
+      "id": "1345786",
+      "name": "HelpRange",
+      "tagline": "Let buyers ask their own AI about your data room",
+      "url": "https://www.producthunt.com/products/helprange?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 71,
+      "commentsCount": 3,
+      "createdAt": "2026-12-07T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/5f20d645-b8dd-4924-a219-76435a8e4cbf.svg?auto=format"
+        "url": "https://ph-files.imgix.net/45f924a1-efab-49ff-98a0-960ddf9a22e9.png?auto=format"
       },
       "topics": {
         "edges": [
           {
             "node": {
-              "name": "Analytics"
-            }
-          },
-          {
-            "node": {
-              "name": "Marketing"
+              "name": "Android"
             }
           },
           {
             "node": {
               "name": "SaaS"
             }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1342770",
-      "name": "Qwen4-35B-A3B",
-      "tagline": "The first open-weight Qwen4 model built for local setups",
-      "url": "https://www.producthunt.com/products/qwen3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 118,
-      "commentsCount": 2,
-      "createdAt": "2026-12-06T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/059074b6-4385-452b-b591-c087534c8a19.avif?auto=format"
-      },
-      "topics": {
-        "edges": [
+          },
           {
             "node": {
-              "name": "Open Source"
+              "name": "Privacy"
             }
           },
           {
             "node": {
               "name": "Artificial Intelligence"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1332839",
-      "name": "SixWings",
-      "tagline": "Turn GEO into a service your agency can sell and deliver",
-      "url": "https://www.producthunt.com/products/sixwings?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 101,
-      "commentsCount": 15,
-      "createdAt": "2026-12-06T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/4976d70b-817b-425c-8939-49b28f4aa468.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Marketing"
-            }
-          },
-          {
-            "node": {
-              "name": "SEO"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1329417",
-      "name": "Human Required",
-      "tagline": "Human Required is a Mac focus app for AI coding",
-      "url": "https://www.producthunt.com/products/human-required?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 96,
-      "commentsCount": 11,
-      "createdAt": "2026-12-06T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/bdbe6d6e-30e2-42f3-9340-688c9b1e5971.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Productivity"
-            }
-          },
-          {
-            "node": {
-              "name": "Developer Tools"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1335268",
-      "name": "Where Did I Go? Travel Recap",
-      "tagline": "Your photos already know every country you've been to",
-      "url": "https://www.producthunt.com/products/where-did-i-go-travel-recap?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 89,
-      "commentsCount": 16,
-      "createdAt": "2026-12-06T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/launch-image-uploads/dfe2ef61-6791-422c-92f5-f23178bb1885/5912f721ffdf3048a3c842a45b6938d32813d21cb18923a473a3c53b03042ad0.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Travel"
-            }
-          },
-          {
-            "node": {
-              "name": "Photography"
-            }
-          },
-          {
-            "node": {
-              "name": "Apple"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1330050",
-      "name": "dl.new",
-      "tagline": "A router with a flat bill for your coding agent",
-      "url": "https://www.producthunt.com/products/dl-new?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 86,
-      "commentsCount": 9,
-      "createdAt": "2026-12-06T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/8fd48301-1923-45ee-9849-093de58cad58.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Open Source"
-            }
-          },
-          {
-            "node": {
-              "name": "Developer Tools"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          },
-          {
-            "node": {
-              "name": "GitHub"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1327578",
-      "name": "musicrank",
-      "tagline": "Every streaming chart, added up into one",
-      "url": "https://www.producthunt.com/products/musicrank?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 82,
-      "commentsCount": 1,
-      "createdAt": "2026-12-06T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/launch-image-uploads/35e877ea-9c1c-43af-9479-9c65936bec10/d11492daa8cb9513106a844aec45c26808ff2cb6c12be010873b12941480156f.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Music"
-            }
-          },
-          {
-            "node": {
-              "name": "Analytics"
-            }
-          },
-          {
-            "node": {
-              "name": "Data Visualization"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1335173",
-      "name": "DirectConnect",
-      "tagline": "Easily transfer files between computers over USB-C",
-      "url": "https://www.producthunt.com/products/directconnect?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 80,
-      "commentsCount": 5,
-      "createdAt": "2026-12-06T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/c05eb663-87bc-4ac5-9df9-87b95f78e7e4.svg?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Windows"
-            }
-          },
-          {
-            "node": {
-              "name": "Mac"
-            }
-          },
-          {
-            "node": {
-              "name": "Productivity"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1328612",
-      "name": "Nibbu",
-      "tagline": "A Dynamic Island for every Mac, with Claude Code inside",
-      "url": "https://www.producthunt.com/products/nibbu?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 77,
-      "commentsCount": 4,
-      "createdAt": "2026-12-06T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/99db8573-01f0-4dbe-b0bc-85b4c4756e3c.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Productivity"
-            }
-          },
-          {
-            "node": {
-              "name": "Developer Tools"
-            }
-          },
-          {
-            "node": {
-              "name": "Apple"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1320704",
-      "name": "TixSight",
-      "tagline": "Know what your tickets are worth and when to sell",
-      "url": "https://www.producthunt.com/products/tixsight?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 77,
-      "commentsCount": 2,
-      "createdAt": "2026-12-06T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/1cac0ec3-aba2-401b-95ac-1afbca9b5036.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Productivity"
-            }
-          },
-          {
-            "node": {
-              "name": "Analytics"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1341627",
-      "name": "HideTheRest",
-      "tagline": "Hide, blur or black out any part of your Mac screen.",
-      "url": "https://www.producthunt.com/products/hidetherest?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 76,
-      "commentsCount": 11,
-      "createdAt": "2026-12-06T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/53273f1a-3c48-49b0-a0b1-e781a5b0b72c.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Mac"
-            }
-          },
-          {
-            "node": {
-              "name": "Productivity"
-            }
-          },
-          {
-            "node": {
-              "name": "Menu Bar Apps"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1335546",
-      "name": "HeyDock",
-      "tagline": "A Mac Dock that changes with whatever you're working on",
-      "url": "https://www.producthunt.com/products/heydock?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 71,
-      "commentsCount": 2,
-      "createdAt": "2026-12-06T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/292271cf-ad4f-4dfd-a777-3d11874312c3.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Mac"
-            }
-          },
-          {
-            "node": {
-              "name": "Productivity"
-            }
-          },
-          {
-            "node": {
-              "name": "Apple"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1337063",
-      "name": "the kluc",
-      "tagline": "Key, BPM and loudness for DJs, offline on Mac and Windows",
-      "url": "https://www.producthunt.com/products/the-kluc?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 71,
-      "commentsCount": 3,
-      "createdAt": "2026-12-06T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/040d9ad4-1684-4b09-bb7d-317e5018e470.svg?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Music"
-            }
-          },
-          {
-            "node": {
-              "name": "DJing"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1341878",
-      "name": "Taonest",
-      "tagline": "Share everyday moments around the interests you love",
-      "url": "https://www.producthunt.com/products/taonest?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 71,
-      "commentsCount": 1,
-      "createdAt": "2026-12-06T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/233b30bf-f6d4-43a7-9516-95b29cb65cf8.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Social Media"
-            }
-          },
-          {
-            "node": {
-              "name": "Travel"
-            }
-          },
-          {
-            "node": {
-              "name": "Photography"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1329293",
-      "name": "Spelly",
-      "tagline": "See where your pronunciation goes wrong, and how to fix it",
-      "url": "https://www.producthunt.com/products/spelly-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 69,
-      "commentsCount": 4,
-      "createdAt": "2026-12-06T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/launch-image-uploads/b5ad8159-83de-434b-a329-e21b96af0158/fd868e6596be67459e761e9008077a608c08394dd8fbe40b4c951f376d2ab893.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Education"
-            }
-          },
-          {
-            "node": {
-              "name": "Languages"
             }
           }
         ]
