@@ -1,16 +1,37 @@
 {
-  "fetchedAt": "2026-12-09T05:24:03.819Z",
+  "fetchedAt": "2026-12-09T20:22:14.705Z",
   "posts": [
     {
-      "id": "1344231",
-      "name": "Buffy by Freebuff",
-      "tagline": "Your 100% free, unlimited personal AI assistant",
-      "url": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 376,
-      "commentsCount": 98,
-      "createdAt": "2026-12-08T08:01:00Z",
+      "id": "1350899",
+      "name": "Solid",
+      "tagline": "Autonomymaxxing your business.",
+      "url": "https://www.producthunt.com/products/solid-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 252,
+      "commentsCount": 28,
+      "createdAt": "2026-12-09T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format"
+        "url": "https://ph-files.imgix.net/edccf45e-99ee-4a26-95d4-4ccccda6431e.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "YouTube"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1343882",
+      "name": "Lenz",
+      "tagline": "The second pair of eyes for your ChatGPT & Claude work",
+      "url": "https://www.producthunt.com/products/lenz-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 252,
+      "commentsCount": 60,
+      "createdAt": "2026-12-09T08:00:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/6f1eb86c-4a66-4f2d-9876-c5e6f354aa49.png?auto=format"
       },
       "topics": {
         "edges": [
@@ -21,38 +42,7 @@
           },
           {
             "node": {
-              "name": "Artificial Intelligence"
-            }
-          },
-          {
-            "node": {
-              "name": "Vibe coding"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1347360",
-      "name": "Evals by Agnost AI",
-      "tagline": "Self-maintaining evals for your AI agents",
-      "url": "https://www.producthunt.com/products/agnost-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 357,
-      "commentsCount": 36,
-      "createdAt": "2026-12-08T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/launch-image-uploads/28b9d1f0-7e41-46c6-ae51-28165dd3e8c8/ce43d26d448591dc457d7f6e3e7c2c9425cd97c0746bf1d0fb7b2a09d34193fa.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Analytics"
-            }
-          },
-          {
-            "node": {
-              "name": "Developer Tools"
+              "name": "Writing"
             }
           },
           {
@@ -64,108 +54,15 @@
       }
     },
     {
-      "id": "1343924",
-      "name": "Concourse",
-      "tagline": "Build proactive finance AI agents on your data",
-      "url": "https://www.producthunt.com/products/concourse-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 286,
-      "commentsCount": 51,
-      "createdAt": "2026-12-08T08:01:00Z",
+      "id": "1310522",
+      "name": "Switch AI",
+      "tagline": "Your AI agents are now teammates in Slack or Teams",
+      "url": "https://www.producthunt.com/products/switch-11?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 247,
+      "commentsCount": 27,
+      "createdAt": "2026-12-09T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/56ca472e-37d4-4f1c-9068-19e92e59f570.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          },
-          {
-            "node": {
-              "name": "Finance"
-            }
-          },
-          {
-            "node": {
-              "name": "Accounting"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1348678",
-      "name": "MagicOS by Magic Patterns",
-      "tagline": "Claude Design alternative",
-      "url": "https://www.producthunt.com/products/magicpatterns?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 250,
-      "commentsCount": 40,
-      "createdAt": "2026-12-08T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/d9003319-4dde-4b4d-a10d-b033278e270b.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Design Tools"
-            }
-          },
-          {
-            "node": {
-              "name": "Developer Tools"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1342458",
-      "name": "OfinTech Desk 2.0",
-      "tagline": "Accounting workspace for computing based on your books",
-      "url": "https://www.producthunt.com/products/ofintech-desk?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 170,
-      "commentsCount": 28,
-      "createdAt": "2026-12-08T08:00:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/launch-image-uploads/78b64ad2-21a5-4c24-8e34-4c69da56f568/bf98ec62009358c6e5d4a349085c26e94e308b339bc974ff9470905436b4eb80.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Open Source"
-            }
-          },
-          {
-            "node": {
-              "name": "Fintech"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1348626",
-      "name": "Trigger.dev: Agent observability",
-      "tagline": "See why your AI agent runs fail, then fix and replay them",
-      "url": "https://www.producthunt.com/products/trigger-dev?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 157,
-      "commentsCount": 7,
-      "createdAt": "2026-12-08T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/launch-image-uploads/a8dd5505-30d8-43af-9581-313d9402a111/55bfa95c9dfa608cb27cb85bd11bbaa135a387f63a864dd5f4824958427787bf.jpeg?auto=format"
+        "url": "https://ph-files.imgix.net/5917cf89-3594-479c-9675-332816617cb4.png?auto=format"
       },
       "topics": {
         "edges": [
@@ -193,52 +90,21 @@
       }
     },
     {
-      "id": "1348283",
-      "name": "Mo for Pull Requests ",
-      "tagline": "Catch bugs before you merge with automated PR testing",
-      "url": "https://www.producthunt.com/products/momentic-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 136,
-      "commentsCount": 18,
-      "createdAt": "2026-12-08T08:01:00Z",
+      "id": "1340782",
+      "name": "Viktor Jobs",
+      "tagline": "Delegate outcomes, not tasks",
+      "url": "https://www.producthunt.com/products/viktor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 167,
+      "commentsCount": 33,
+      "createdAt": "2026-12-09T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/133b635b-14a2-4d35-acca-4f6a07ca7552.png?auto=format"
+        "url": "https://ph-files.imgix.net/2baa35e4-ee22-4a0f-b67d-8fdb263abb8b.gif?auto=format"
       },
       "topics": {
         "edges": [
           {
             "node": {
-              "name": "Software Engineering"
-            }
-          },
-          {
-            "node": {
-              "name": "Developer Tools"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1346538",
-      "name": "Makelead",
-      "tagline": "The AI sales rep that books meetings for you",
-      "url": "https://www.producthunt.com/products/makelead?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 132,
-      "commentsCount": 11,
-      "createdAt": "2026-12-08T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/launch-image-uploads/818be091-1c0c-43a0-9fd5-76ca55518bc2/4390a4469830288c78b72d396c5ad69056e35ee79f3c6ef0ca7d774a155e3cbf.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Sales"
+              "name": "Slack"
             }
           },
           {
@@ -255,21 +121,42 @@
       }
     },
     {
-      "id": "1322435",
-      "name": "Artie Catalog",
-      "tagline": "Data lineage, mapped in minutes",
-      "url": "https://www.producthunt.com/products/artie?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 125,
-      "commentsCount": 18,
-      "createdAt": "2026-12-08T08:00:00Z",
+      "id": "1342244",
+      "name": "Mistral Crashtral",
+      "tagline": "Mistral's physics model for frontal crash simulation",
+      "url": "https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 148,
+      "commentsCount": 2,
+      "createdAt": "2026-12-09T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/74489726-3b0b-44f6-b785-852597f78910.png?auto=format"
+        "url": "https://ph-files.imgix.net/d919d905-dfb4-40aa-b873-98c364387b9e.png?auto=format"
       },
       "topics": {
         "edges": [
           {
             "node": {
-              "name": "Developer Tools"
+              "name": "Artificial Intelligence"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1350573",
+      "name": "Nano Banana 3",
+      "tagline": "Google's image model with 8K output, transparency and layers",
+      "url": "https://www.producthunt.com/products/nano-banana-3-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 132,
+      "commentsCount": 2,
+      "createdAt": "2026-12-09T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/launch-image-uploads/1ffe08fb-b718-4657-9e37-8afeca97be55/1e2e4dbffccf49d630877984b03050c6ce1a139a338d81aeb8e2c7e279fce8b4.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Design Tools"
             }
           },
           {
@@ -279,54 +166,59 @@
           },
           {
             "node": {
-              "name": "Data"
+              "name": "Photo editing"
             }
           }
         ]
       }
     },
     {
-      "id": "1340602",
-      "name": "Fish Audio Transcribe Stream 2",
-      "tagline": "Speech-to-text for voice agents, with early turn detection",
-      "url": "https://www.producthunt.com/products/fish-speech?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 123,
+      "id": "1343617",
+      "name": "Mina 2.0",
+      "tagline": "AI sales teammate that works the whole call with your reps",
+      "url": "https://www.producthunt.com/products/mina-meeting-assistant?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 116,
+      "commentsCount": 17,
+      "createdAt": "2026-12-09T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/61f1d9ef-07cf-4f52-b05d-4dd5f4386a5b.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Productivity"
+            }
+          },
+          {
+            "node": {
+              "name": "Sales"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1350952",
+      "name": "Cora by Canva",
+      "tagline": "Canva's AI agent that builds whole projects, fully editable",
+      "url": "https://www.producthunt.com/products/canva?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 114,
       "commentsCount": 3,
-      "createdAt": "2026-12-08T08:01:00Z",
+      "createdAt": "2026-12-09T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/de61d5ee-7fae-4c8e-912f-4455aa708f5c.png?auto=format"
+        "url": "https://ph-files.imgix.net/launch-image-uploads/664dfc69-eb21-43e2-ace7-ad153ace96ee/8b005ceb1c5c3028ae574fda9c959f71df4f66f90f030f0e925e8dde7265f348.png?auto=format"
       },
       "topics": {
         "edges": [
           {
             "node": {
-              "name": "Artificial Intelligence"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1348309",
-      "name": "Weave Code Max",
-      "tagline": "High-quality coding agent work for $10 / month",
-      "url": "https://www.producthunt.com/products/weave?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 119,
-      "commentsCount": 4,
-      "createdAt": "2026-12-08T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/launch-image-uploads/9de690dd-f53f-4e77-ba5e-90cbc99516c2/a55b0e194f3e9f26c91fbebd6f9f59aa4018739c7e263d358d24730e38f5fa53.jpeg?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Software Engineering"
-            }
-          },
-          {
-            "node": {
-              "name": "Developer Tools"
+              "name": "Design Tools"
             }
           },
           {
@@ -336,28 +228,28 @@
           },
           {
             "node": {
-              "name": "GitHub"
+              "name": "Graphics & Design"
             }
           }
         ]
       }
     },
     {
-      "id": "1349157",
-      "name": "Exaflop by Luminal",
-      "tagline": "Launch a swarm of coding agents that check their work.",
-      "url": "https://www.producthunt.com/products/exaflop-by-luminal?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 114,
-      "commentsCount": 9,
-      "createdAt": "2026-12-08T08:01:00Z",
+      "id": "1341904",
+      "name": "Vevos",
+      "tagline": "Give your AI agents a playbook, and proof they followed it",
+      "url": "https://www.producthunt.com/products/vevos-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 113,
+      "commentsCount": 13,
+      "createdAt": "2026-12-09T08:00:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/08e149bd-23f1-477f-8ad6-7a388516829f.svg?auto=format"
+        "url": "https://ph-files.imgix.net/42fdf7de-c884-4365-b86f-c3e1a39c2457.svg?auto=format"
       },
       "topics": {
         "edges": [
           {
             "node": {
-              "name": "Software Engineering"
+              "name": "Productivity"
             }
           },
           {
@@ -374,47 +266,114 @@
       }
     },
     {
-      "id": "1348603",
-      "name": "Callhome by Casco",
-      "tagline": "Test webhooks without leaving your coding agent",
-      "url": "https://www.producthunt.com/products/callhome-by-casco?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 114,
-      "commentsCount": 11,
-      "createdAt": "2026-12-08T08:01:00Z",
+      "id": "1337406",
+      "name": "Whalesync Workflows",
+      "tagline": "Your AI agent builds automations. Whalesync runs them.",
+      "url": "https://www.producthunt.com/products/whalesync?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 110,
+      "commentsCount": 15,
+      "createdAt": "2026-12-09T08:00:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/launch-image-uploads/d0503882-b8ce-4fdb-9337-9acd31e3e764/a445df7dab00e0752ce8d24d4673a4c764ca353730362f8d11b5cfafb04b6684.png?auto=format"
+        "url": "https://ph-files.imgix.net/launch-image-uploads/4eb47d48-4d24-418b-ab5f-f4c5bba58271/cd6be2e0b3b33968b3a9790284d02cf4e8dcb7795f966c627c2a41f6d82a5e1f.png?auto=format"
       },
       "topics": {
         "edges": [
           {
             "node": {
-              "name": "Open Source"
+              "name": "Productivity"
             }
           },
+          {
+            "node": {
+              "name": "SaaS"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1350368",
+      "name": "Career Visibility Report by Trove",
+      "tagline": "See what AI tells people about you for free",
+      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 107,
+      "commentsCount": 26,
+      "createdAt": "2026-12-09T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/launch-image-uploads/54cf1843-7993-4425-abd7-4fa6a17ddb48/f3302aa0f8fcf1d987f8ae5150aaa7200402a94306fbe28ec37486c8a552fb81.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Branding"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          },
+          {
+            "node": {
+              "name": "Career"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1345843",
+      "name": "Amnify",
+      "tagline": "AI agents that find security issues and fix them via PRs",
+      "url": "https://www.producthunt.com/products/amnify?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 94,
+      "commentsCount": 6,
+      "createdAt": "2026-12-09T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/241a1e9b-8db2-439a-8454-0cba3ee72e9a.png?auto=format"
+      },
+      "topics": {
+        "edges": [
           {
             "node": {
               "name": "Developer Tools"
             }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          },
+          {
+            "node": {
+              "name": "Security"
+            }
           }
         ]
       }
     },
     {
-      "id": "1347906",
-      "name": "Cohere Transcribe 2",
-      "tagline": "Top open-weight ASR with word timestamps and a 450M Nano",
-      "url": "https://www.producthunt.com/products/cohere-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 109,
-      "commentsCount": 7,
-      "createdAt": "2026-12-08T08:01:00Z",
+      "id": "1348879",
+      "name": "Fencer Intel",
+      "tagline": "Find exploited vulnerabilities in your dependencies, free",
+      "url": "https://www.producthunt.com/products/fencer-intel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 90,
+      "commentsCount": 22,
+      "createdAt": "2026-12-09T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/0edf9bfc-169b-44fb-89ee-edbf53de5f7c.png?auto=format"
+        "url": "https://ph-files.imgix.net/874f2b72-30a7-46fa-8bd9-0741e862ce13.png?auto=format"
       },
       "topics": {
         "edges": [
           {
             "node": {
-              "name": "Open Source"
+              "name": "Developer Tools"
             }
           },
           {
@@ -424,84 +383,84 @@
           },
           {
             "node": {
-              "name": "Audio"
+              "name": "Security"
             }
           }
         ]
       }
     },
     {
-      "id": "1347937",
-      "name": "Postatron",
-      "tagline": "Let your AI agent run your social media on 8 platforms",
-      "url": "https://www.producthunt.com/products/postatron?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 106,
-      "commentsCount": 9,
-      "createdAt": "2026-12-08T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/launch-image-uploads/50847599-1c2c-4c25-b187-0f2cf727b2e3/f871f69c831bc12984cdfc395d1a6d10c33611ef6bac6df396dc5d0a77e8469b.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Social Media"
-            }
-          },
-          {
-            "node": {
-              "name": "Marketing"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1349009",
-      "name": "Signal",
-      "tagline": "Turn one customer interview into a full case study campaign ",
-      "url": "https://www.producthunt.com/products/vouch-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 102,
-      "commentsCount": 18,
-      "createdAt": "2026-12-08T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/0f1859bb-a2d5-4230-924f-0c27d6364cc5.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Marketing"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          },
-          {
-            "node": {
-              "name": "Video"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1348857",
-      "name": "Reflex Workflows",
-      "tagline": "Build AI workflows into the software that runs your business",
-      "url": "https://www.producthunt.com/products/reflex-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 98,
+      "id": "1348977",
+      "name": "Kindle Author Notes",
+      "tagline": "Discover the story behind the story as you read",
+      "url": "https://www.producthunt.com/products/kindle-2026?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 87,
       "commentsCount": 1,
-      "createdAt": "2026-12-08T08:01:00Z",
+      "createdAt": "2026-12-09T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/1351e4aa-50b4-4335-bf29-61b23fce740d.png?auto=format"
+        "url": "https://ph-files.imgix.net/4ee11401-ee90-477b-8086-2f2a5e252a4a.webp?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "eBook Reader"
+            }
+          },
+          {
+            "node": {
+              "name": "Notes"
+            }
+          },
+          {
+            "node": {
+              "name": "Books"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1338935",
+      "name": "Sphere",
+      "tagline": "Fast calorie tracking, built on USDA data",
+      "url": "https://www.producthunt.com/products/sphere-7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 82,
+      "commentsCount": 14,
+      "createdAt": "2026-12-09T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/e7443876-c006-464c-8f1a-a7841e77ffa8.jpeg?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "iOS"
+            }
+          },
+          {
+            "node": {
+              "name": "Health & Fitness"
+            }
+          },
+          {
+            "node": {
+              "name": "Nutrition"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1342584",
+      "name": "Context Link",
+      "tagline": "Keep company context across multiple tools in sync",
+      "url": "https://www.producthunt.com/products/context-link?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 81,
+      "commentsCount": 4,
+      "createdAt": "2026-12-09T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/ecba4483-ae22-4d02-b5c9-681797b4eeb7.png?auto=format"
       },
       "topics": {
         "edges": [
@@ -514,51 +473,87 @@
             "node": {
               "name": "Artificial Intelligence"
             }
+          },
+          {
+            "node": {
+              "name": "Business Intelligence"
+            }
           }
         ]
       }
     },
     {
-      "id": "1344265",
-      "name": "Andromeda Surgical",
-      "tagline": "iPad training app for robotic semi-autonomous iPad surgery",
-      "url": "https://www.producthunt.com/products/andromeda-surgical?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 94,
-      "commentsCount": 2,
-      "createdAt": "2026-12-08T08:01:00Z",
+      "id": "1338222",
+      "name": "Citable",
+      "tagline": "Your performance marketer to win buyers who decide in AI",
+      "url": "https://www.producthunt.com/products/citable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 80,
+      "commentsCount": 3,
+      "createdAt": "2026-12-09T08:00:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/launch-image-uploads/ffeecae7-91f5-4220-94ee-e71797f7f51e/df8fe9818a77e5e0d62e99b41009f3feae805d5eb64c11f02dac82661e15d966.jpeg?auto=format"
+        "url": "https://ph-files.imgix.net/launch-image-uploads/8651ad38-aa7c-4c86-9fd4-a0a5ca7f927e/30a0faa41d5d9c22c339171547254cf5cdf51a02aaf5bb72146391e50cba39dc.png?auto=format"
       },
       "topics": {
         "edges": [
           {
             "node": {
-              "name": "iPad"
+              "name": "Analytics"
             }
           },
           {
             "node": {
-              "name": "Robots"
+              "name": "Marketing"
             }
           },
           {
             "node": {
-              "name": "Health"
+              "name": "Artificial Intelligence"
             }
           }
         ]
       }
     },
     {
-      "id": "1347027",
-      "name": "Remix 2.0",
-      "tagline": "Idea→researched→tested→shipped, by agents on your real app",
-      "url": "https://www.producthunt.com/products/remix-9?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 84,
-      "commentsCount": 5,
-      "createdAt": "2026-12-08T08:01:00Z",
+      "id": "1349594",
+      "name": "Unison",
+      "tagline": "Your Android phone on your Mac, over Wi-Fi",
+      "url": "https://www.producthunt.com/products/unison-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 80,
+      "commentsCount": 2,
+      "createdAt": "2026-12-09T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/587a6aba-89c0-4adb-a395-391d885439aa.svg?auto=format"
+        "url": "https://ph-files.imgix.net/70d6be94-e4db-40eb-900c-9cbb9a6bceee.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Android"
+            }
+          },
+          {
+            "node": {
+              "name": "Mac"
+            }
+          },
+          {
+            "node": {
+              "name": "Productivity"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1350088",
+      "name": "Doan",
+      "tagline": "Design screens with your coding agent before it writes code",
+      "url": "https://www.producthunt.com/products/doan?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 75,
+      "commentsCount": 11,
+      "createdAt": "2026-12-09T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/e31ead79-ca37-4ef5-878a-ba180a1c25c9.png?auto=format"
       },
       "topics": {
         "edges": [
@@ -581,15 +576,15 @@
       }
     },
     {
-      "id": "1348285",
-      "name": "Shotik",
-      "tagline": "The AI growth engineer for your app",
-      "url": "https://www.producthunt.com/products/shotik?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 84,
+      "id": "1321881",
+      "name": "Switch for Claude",
+      "tagline": "Every Claude account open at once, with live usage limits",
+      "url": "https://www.producthunt.com/products/switch-for-claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 75,
       "commentsCount": 5,
-      "createdAt": "2026-12-08T08:01:00Z",
+      "createdAt": "2026-12-09T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/2f382b4d-faae-49d8-989d-cf0c25160888.png?auto=format"
+        "url": "https://ph-files.imgix.net/65b4dad0-98e5-4257-888a-2b3179a72c59.png?auto=format"
       },
       "topics": {
         "edges": [
@@ -606,6 +601,11 @@
           {
             "node": {
               "name": "Artificial Intelligence"
+            }
+          },
+          {
+            "node": {
+              "name": "GitHub"
             }
           }
         ]
