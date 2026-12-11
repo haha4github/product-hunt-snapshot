@@ -1,53 +1,84 @@
 {
-  "fetchedAt": "2026-12-11T03:08:42.176Z",
+  "fetchedAt": "2026-12-11T20:37:07.017Z",
   "posts": [
     {
-      "id": "1305582",
-      "name": "Kilo Desktop",
-      "tagline": "Run coding agents side by side in one window",
-      "url": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 357,
-      "commentsCount": 73,
-      "createdAt": "2026-12-10T08:01:00Z",
+      "id": "1338612",
+      "name": "Altertable.ai",
+      "tagline": "The agentic platform that puts your company data to work",
+      "url": "https://www.producthunt.com/products/altertable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 286,
+      "commentsCount": 77,
+      "createdAt": "2026-12-11T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/7466b864-4496-4946-bad4-02b59a64a39d.jpeg?auto=format"
+        "url": "https://ph-files.imgix.net/2b80dae2-e86d-42d2-b3d4-3c1207edf4e1.jpeg?auto=format"
       },
       "topics": {
         "edges": [
           {
             "node": {
-              "name": "Productivity"
-            }
-          },
-          {
-            "node": {
-              "name": "Open Source"
-            }
-          },
-          {
-            "node": {
               "name": "Developer Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "Database"
+            }
+          },
+          {
+            "node": {
+              "name": "SDK"
             }
           }
         ]
       }
     },
     {
-      "id": "1351243",
-      "name": "Bond",
-      "tagline": "The AI manager for your work",
-      "url": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 320,
-      "commentsCount": 29,
-      "createdAt": "2026-12-10T08:01:00Z",
+      "id": "1355028",
+      "name": "Claude Duet",
+      "tagline": "Proactive AI agent for work",
+      "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 259,
+      "commentsCount": 15,
+      "createdAt": "2026-12-11T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/9549c2a7-a9ae-4f01-aca2-0d295601434b.png?auto=format"
+        "url": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format"
       },
       "topics": {
         "edges": [
           {
             "node": {
-              "name": "Email"
+              "name": "Messaging"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          },
+          {
+            "node": {
+              "name": "Bots"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1353274",
+      "name": "Nico",
+      "tagline": "AI desktop buddy. Share your screen, talk about anything.",
+      "url": "https://www.producthunt.com/products/nico-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 219,
+      "commentsCount": 36,
+      "createdAt": "2026-12-11T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/4e47864c-c21b-4011-9105-d27bf0435362.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Mac"
             }
           },
           {
@@ -64,163 +95,137 @@
       }
     },
     {
-      "id": "1353406",
-      "name": "AI Search Console by Writesonic",
-      "tagline": "Search Console for ChatGPT: from mention to conversion",
-      "url": "https://www.producthunt.com/products/writesonic-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 196,
-      "commentsCount": 41,
-      "createdAt": "2026-12-10T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/launch-image-uploads/162de898-53e7-4e27-b436-3842fe7c3c50/dbe43130bba97c099eed0157cbd2d45ba63c29201f5b7d97158b661ac61dc966.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Analytics"
-            }
-          },
-          {
-            "node": {
-              "name": "Marketing"
-            }
-          },
-          {
-            "node": {
-              "name": "SEO"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1352597",
-      "name": "Ideogram 4.6 Dev",
-      "tagline": "Open-weights image editing model you can run on 24 GB",
-      "url": "https://www.producthunt.com/products/ideogram?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 162,
+      "id": "1352871",
+      "name": "Claude Explore",
+      "tagline": "Find, remix, and share what people make with Claude",
+      "url": "https://www.producthunt.com/products/claude-explore?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 156,
       "commentsCount": 3,
-      "createdAt": "2026-12-10T08:01:00Z",
+      "createdAt": "2026-12-11T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/f9f4ccaa-df30-4c59-bf35-ba1332176dd5.png?auto=format"
+        "url": "https://ph-files.imgix.net/1c667d75-78a8-4ed8-81a0-7a340df7f069.png?auto=format"
       },
       "topics": {
         "edges": [
           {
             "node": {
-              "name": "Artificial Intelligence"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1352678",
-      "name": "Tavus PAL Portal",
-      "tagline": "In-person AI kiosk that talks, listens and takes orders",
-      "url": "https://www.producthunt.com/products/tavus?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 133,
-      "commentsCount": 6,
-      "createdAt": "2026-12-10T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/c2bb18a4-f587-45b8-b785-84a113beeb3f.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Customer Communication"
-            }
-          },
-          {
-            "node": {
-              "name": "Hardware"
+              "name": "Productivity"
             }
           },
           {
             "node": {
               "name": "Artificial Intelligence"
             }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1352551",
-      "name": "Encore",
-      "tagline": "Let your agent ship to production in your own cloud",
-      "url": "https://www.producthunt.com/products/encore-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 131,
-      "commentsCount": 11,
-      "createdAt": "2026-12-10T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/b9d15816-850c-440e-a223-6038a6508711.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Open Source"
-            }
           },
           {
             "node": {
-              "name": "Developer Tools"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
+              "name": "No-Code"
             }
           }
         ]
       }
     },
     {
-      "id": "1350657",
-      "name": "Ink",
-      "tagline": "Remove AI slop from text while keeping facts and meaning.",
-      "url": "https://www.producthunt.com/products/ink-9?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "id": "1354133",
+      "name": "Qwen-SVG",
+      "tagline": "Unified Vision, Language & Audio Generation Through Code",
+      "url": "https://www.producthunt.com/products/qwen4-max-preview?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
       "votesCount": 120,
-      "commentsCount": 26,
-      "createdAt": "2026-12-10T08:01:00Z",
+      "commentsCount": 2,
+      "createdAt": "2026-12-11T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/launch-image-uploads/973d6244-e2b1-424a-a658-0de47345feee/146d360ab07f6075ad9159be5226111d0cdbc7ec4b0d2d3cd5b5e660be803e80.png?auto=format"
+        "url": "https://ph-files.imgix.net/25a326e0-5e48-4dba-99db-2701372a5233.vnd.microsoft.icon?auto=format"
       },
       "topics": {
         "edges": [
           {
             "node": {
-              "name": "Writing"
+              "name": "Design Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "Productivity"
+            }
+          },
+          {
+            "node": {
+              "name": "Open Source"
             }
           }
         ]
       }
     },
     {
-      "id": "1351922",
-      "name": "Dotmail by OpenAI",
-      "tagline": "Give your ChatGPT agent its own email address",
-      "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 108,
+      "id": "1347295",
+      "name": "Hronika",
+      "tagline": "Version control for AI agents",
+      "url": "https://www.producthunt.com/products/hronika?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 109,
+      "commentsCount": 20,
+      "createdAt": "2026-12-11T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/d69656b2-287f-4d81-b357-cab939ac1f74.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Developer Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "SDK"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1338920",
+      "name": "Tacit Headphones",
+      "tagline": "Headphones that turn silently mouthed words into AI prompts",
+      "url": "https://www.producthunt.com/products/tacit-headphones?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 100,
+      "commentsCount": 4,
+      "createdAt": "2026-12-11T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/13fcdbe1-144b-40b9-bca8-c2e7aa6cd1de.jpeg?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Wearables"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          },
+          {
+            "node": {
+              "name": "Audio"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1354719",
+      "name": "Exa 3.1",
+      "tagline": "Faster search for AI agents, with a bigger structured index",
+      "url": "https://www.producthunt.com/products/exa-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 97,
       "commentsCount": 5,
-      "createdAt": "2026-12-10T08:01:00Z",
+      "createdAt": "2026-12-11T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/65dccfcc-fb08-4486-a64d-a56f0f239251.jpeg?auto=format"
+        "url": "https://ph-files.imgix.net/1317b6f2-4db6-40ea-ba5b-8ed288ec4b11.jpeg?auto=format"
       },
       "topics": {
         "edges": [
-          {
-            "node": {
-              "name": "Email"
-            }
-          },
-          {
-            "node": {
-              "name": "Productivity"
-            }
-          },
           {
             "node": {
               "name": "Artificial Intelligence"
@@ -230,160 +235,170 @@
       }
     },
     {
-      "id": "1313526",
-      "name": "Smooth AI",
-      "tagline": "Real-time AI for global professionals",
-      "url": "https://www.producthunt.com/products/smooth-ai-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 105,
-      "commentsCount": 14,
-      "createdAt": "2026-12-10T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/880d7b3d-1b61-4eeb-a03a-c64e06299f2f.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Productivity"
-            }
-          },
-          {
-            "node": {
-              "name": "Meetings"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1352652",
-      "name": "Gemini Minis",
-      "tagline": "An agent model built for privacy and teamwork",
-      "url": "https://www.producthunt.com/products/g-suite-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 103,
-      "commentsCount": 1,
-      "createdAt": "2026-12-10T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/b3f4bbb9-8657-4eec-a120-9c6ab40a955f.jpeg?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Task Management"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          },
-          {
-            "node": {
-              "name": "Search"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1351803",
-      "name": "MiniMax Code",
-      "tagline": "Coding harness and desktop agent built for token efficiency",
-      "url": "https://www.producthunt.com/products/minimax?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 99,
-      "commentsCount": 3,
-      "createdAt": "2026-12-10T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/bc058428-75cd-4e38-92e9-c4e055bd1599.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Productivity"
-            }
-          },
-          {
-            "node": {
-              "name": "Developer Tools"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1342434",
-      "name": "Funding Round Calculator by Mantle",
-      "tagline": "Model your next round in real time.",
-      "url": "https://www.producthunt.com/products/withmantle?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 98,
-      "commentsCount": 3,
-      "createdAt": "2026-12-10T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/fdc88f68-8c37-4dc0-8d56-bd8185c818a6.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Venture Capital"
-            }
-          },
-          {
-            "node": {
-              "name": "SaaS"
-            }
-          },
-          {
-            "node": {
-              "name": "Fundraising"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1348360",
-      "name": "Trunk Dynamic CI",
-      "tagline": "Only run the jobs you need",
-      "url": "https://www.producthunt.com/products/trunk-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 95,
-      "commentsCount": 22,
-      "createdAt": "2026-12-10T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/8efe3c74-2baa-412c-9156-cd7bb8da5557.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Developer Tools"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1338494",
-      "name": "Spark",
-      "tagline": "Visual library for Mac",
-      "url": "https://www.producthunt.com/products/spark-38f7809f-8353-4249-8ae1-fbce08eadf61?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 93,
+      "id": "1354505",
+      "name": "Texthyper",
+      "tagline": "Open source read-it-later app built around highlights",
+      "url": "https://www.producthunt.com/products/texthyper?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 94,
       "commentsCount": 10,
-      "createdAt": "2026-12-10T08:01:00Z",
+      "createdAt": "2026-12-11T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/af8cee93-8f33-479b-b8d9-3e7995070b48.png?auto=format"
+        "url": "https://ph-files.imgix.net/launch-image-uploads/fe5e9c50-cb37-497f-b6c4-b5dcf9f23f4e/210b99857cf81489b6ef37ba9a46a31a8cb97187c502f49328d04b322195a65a.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "iOS"
+            }
+          },
+          {
+            "node": {
+              "name": "Productivity"
+            }
+          },
+          {
+            "node": {
+              "name": "Open Source"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1355434",
+      "name": "Lumo Code",
+      "tagline": "Private AI coding for your terminal",
+      "url": "https://www.producthunt.com/products/proton-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 92,
+      "commentsCount": 5,
+      "createdAt": "2026-12-11T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/f8b1eec1-cbe5-4ce4-8359-cfc693a59080.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Privacy"
+            }
+          },
+          {
+            "node": {
+              "name": "Developer Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1351358",
+      "name": "Koyal TTS by Plivo",
+      "tagline": "TTS for voice agents native in 14+ languages all <200ms",
+      "url": "https://www.producthunt.com/products/plivo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 91,
+      "commentsCount": 30,
+      "createdAt": "2026-12-11T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/50cf4398-bab1-4f2a-bd09-f0ec93370a88.jpeg?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "API"
+            }
+          },
+          {
+            "node": {
+              "name": "Developer Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1354818",
+      "name": "Vibe Kids",
+      "tagline": "Vibe coding for kids: make games & teach AI, 5-12 year olds",
+      "url": "https://www.producthunt.com/products/vibe-kids?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 88,
+      "commentsCount": 6,
+      "createdAt": "2026-12-11T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/e74cce3f-be82-467a-bbb9-de2f467443fe.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Kids"
+            }
+          },
+          {
+            "node": {
+              "name": "Games"
+            }
+          },
+          {
+            "node": {
+              "name": "Vibe coding"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1354819",
+      "name": "Brandfetch for ChatGPT",
+      "tagline": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT",
+      "url": "https://www.producthunt.com/products/brandfetch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 85,
+      "commentsCount": 5,
+      "createdAt": "2026-12-11T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/launch-image-uploads/fe61f625-ec0c-415d-80fc-69498a035a90/98df1c594f4f0215e680fc003091084fc779d7b94a8d2faedb5476e312e06066.gif?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Design Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "Sales"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1355295",
+      "name": "Pane",
+      "tagline": "Your data, as abstract art: a living wallpaper for Mac",
+      "url": "https://www.producthunt.com/products/pane-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 85,
+      "commentsCount": 10,
+      "createdAt": "2026-12-11T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/4de32e5d-d35e-4020-ade6-50897d6f9fda.png?auto=format"
       },
       "topics": {
         "edges": [
@@ -399,84 +414,22 @@
           },
           {
             "node": {
-              "name": "Productivity"
+              "name": "Art"
             }
           }
         ]
       }
     },
     {
-      "id": "1352607",
-      "name": "Paranormal Activity Monitor",
-      "tagline": "Kill what your agent left running on your Mac.",
-      "url": "https://www.producthunt.com/products/paranormal-activity-monitor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 90,
-      "commentsCount": 10,
-      "createdAt": "2026-12-10T08:01:00Z",
+      "id": "1354313",
+      "name": "frugl",
+      "tagline": "Fine-tune a 1B LLM on your machine. No cloud GPU.",
+      "url": "https://www.producthunt.com/products/frugl-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 83,
+      "commentsCount": 8,
+      "createdAt": "2026-12-11T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/launch-image-uploads/9c986e48-98de-4193-98eb-152c5c9d1040/4ee2073f2dfb0cc6eb32392e65f682e8bdbcb60ff2e369121523bd020dfd0883.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Developer Tools"
-            }
-          },
-          {
-            "node": {
-              "name": "Apple"
-            }
-          },
-          {
-            "node": {
-              "name": "Vibe coding"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1351541",
-      "name": "Nothing Ear (note)",
-      "tagline": "Earbuds with a charging case that records meetings",
-      "url": "https://www.producthunt.com/products/nothing-phone-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 88,
-      "commentsCount": 4,
-      "createdAt": "2026-12-10T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/9b2e34f7-f48a-4a28-ba1a-462a4755ce29.jpeg?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Productivity"
-            }
-          },
-          {
-            "node": {
-              "name": "Notes"
-            }
-          },
-          {
-            "node": {
-              "name": "Hardware"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1352288",
-      "name": "Playback",
-      "tagline": "Open-source session replay that runs in your own Supabase",
-      "url": "https://www.producthunt.com/products/recap-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 87,
-      "commentsCount": 9,
-      "createdAt": "2026-12-10T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/622641bb-7681-426c-a274-b93f4db8f10d.png?auto=format"
+        "url": "https://ph-files.imgix.net/launch-image-uploads/6a37078e-9e87-4f76-a11c-02ee85534a07/d83476204d1bfd64c9d53c75b48ee8bdcb61bb18d1e09b05b3dc69fdc316913f.gif?auto=format"
       },
       "topics": {
         "edges": [
@@ -487,105 +440,177 @@
           },
           {
             "node": {
-              "name": "Analytics"
+              "name": "Developer Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          },
+          {
+            "node": {
+              "name": "GitHub"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1354577",
+      "name": "Clarify Signals",
+      "tagline": "Buying signals, right in your CRM.",
+      "url": "https://www.producthunt.com/products/clarify-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 80,
+      "commentsCount": 4,
+      "createdAt": "2026-12-11T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/bbc83610-4564-47a0-a670-8332f7eaaed0.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Sales"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          },
+          {
+            "node": {
+              "name": "CRM"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1353605",
+      "name": "TouchBar Layers",
+      "tagline": "Your Claude and Codex limits, live on the Touch Bar",
+      "url": "https://www.producthunt.com/products/touchbar-layers?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 78,
+      "commentsCount": 11,
+      "createdAt": "2026-12-11T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/120a207b-7087-4a50-82dc-b604754ff9ed.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Developer Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "GitHub"
+            }
+          },
+          {
+            "node": {
+              "name": "Touch Bar Apps"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1349970",
+      "name": "Sarastus",
+      "tagline": "Time your light, meals and sleep to beat jet lag",
+      "url": "https://www.producthunt.com/products/sarastus?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 73,
+      "commentsCount": 7,
+      "createdAt": "2026-12-11T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/f12c5f8b-0b32-4a86-9e2e-b98fc9a71312.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "iOS"
+            }
+          },
+          {
+            "node": {
+              "name": "Health & Fitness"
+            }
+          },
+          {
+            "node": {
+              "name": "Travel"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1340252",
+      "name": "Upcycle",
+      "tagline": "Turn your Bluetooth exercise bike into a smart trainer",
+      "url": "https://www.producthunt.com/products/upcycle?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 73,
+      "commentsCount": 4,
+      "createdAt": "2026-12-11T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/3a6617e6-7014-4725-89c2-215d096873b2.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "iOS"
+            }
+          },
+          {
+            "node": {
+              "name": "Health & Fitness"
+            }
+          },
+          {
+            "node": {
+              "name": "Biking"
+            }
+          },
+          {
+            "node": {
+              "name": "GitHub"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1353187",
+      "name": "Nitrobase",
+      "tagline": "Self-host Supabase, n8n and your apps on your own VPS",
+      "url": "https://www.producthunt.com/products/nitrobase-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 71,
+      "commentsCount": 2,
+      "createdAt": "2026-12-11T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/20cc13c6-fbf3-44b7-b538-21b331f61254.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "SaaS"
             }
           },
           {
             "node": {
               "name": "Developer Tools"
             }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1353028",
-      "name": "Dicta",
-      "tagline": "Local dictation with voice triggers for custom actions",
-      "url": "https://www.producthunt.com/products/dicta-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 82,
-      "commentsCount": 12,
-      "createdAt": "2026-12-10T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/launch-image-uploads/5d32cf62-b01d-4b23-977f-a6fc27c633eb/e72541ab5639bd68053d6ccb718dd66b53c911e558c7b9c2fe6dbaf8ea2728eb.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Mac"
-            }
           },
           {
             "node": {
-              "name": "Productivity"
-            }
-          },
-          {
-            "node": {
-              "name": "Privacy"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1352505",
-      "name": "SendMQ",
-      "tagline": "One API for background jobs and webhooks",
-      "url": "https://www.producthunt.com/products/sendmq?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 79,
-      "commentsCount": 15,
-      "createdAt": "2026-12-10T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/8271c6ad-1937-492a-a7f5-a3b89d9aca8c.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "API"
-            }
-          },
-          {
-            "node": {
-              "name": "Developer Tools"
-            }
-          },
-          {
-            "node": {
-              "name": "Tech"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1351273",
-      "name": "Global Weather Data",
-      "tagline": "precise weather data anytime via API or download buttons",
-      "url": "https://www.producthunt.com/products/global-weather-data?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 79,
-      "commentsCount": 3,
-      "createdAt": "2026-12-10T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/5fce6d46-4192-4b1f-ad96-89007f365f86.x-icon?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Weather"
-            }
-          },
-          {
-            "node": {
-              "name": "API"
-            }
-          },
-          {
-            "node": {
-              "name": "Data Visualization"
+              "name": "GitHub"
             }
           }
         ]
