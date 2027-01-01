@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2027-01-01T12:23:55.037Z",
+  "fetchedAt": "2027-01-01T20:44:12.490Z",
   "posts": [
     {
       "id": "1393436",
       "name": "Skope",
       "tagline": "Give your AI agent taste in design",
       "url": "https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 97,
-      "commentsCount": 7,
+      "votesCount": 201,
+      "commentsCount": 22,
       "createdAt": "2027-01-01T08:01:00Z",
       "thumbnail": {
         "url": "https://ph-files.imgix.net/launch-image-uploads/a3126891-b52a-4571-b1d6-a68cc9fa7ed5/01397cc23f2bb00a7bf3180e7de036a9fd1cb438d758827cbd2f3ab030741306.png?auto=format"
@@ -33,43 +33,12 @@
       }
     },
     {
-      "id": "1390358",
-      "name": "Metal",
-      "tagline": "Run coding agents in parallel on your Mac",
-      "url": "https://www.producthunt.com/products/metal-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 86,
-      "commentsCount": 4,
-      "createdAt": "2027-01-01T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/launch-image-uploads/66a8160b-23d9-4b7b-bb83-252586d6fdf5/478cafe7aab43ab8e10e4f09e21802daab8ab324b64730ed4ca7803029fca0b2.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Mac"
-            }
-          },
-          {
-            "node": {
-              "name": "Developer Tools"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          }
-        ]
-      }
-    },
-    {
       "id": "1388130",
       "name": "Claude Live Translation",
       "tagline": "Turn one phone into a two-way voice translator",
       "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 81,
-      "commentsCount": 3,
+      "votesCount": 153,
+      "commentsCount": 7,
       "createdAt": "2027-01-01T08:01:00Z",
       "thumbnail": {
         "url": "https://ph-files.imgix.net/4db03f24-f712-4d64-9ec6-d2fd5b42485f.png?auto=format"
@@ -95,12 +64,43 @@
       }
     },
     {
+      "id": "1390358",
+      "name": "Metal",
+      "tagline": "Run coding agents in parallel on your Mac",
+      "url": "https://www.producthunt.com/products/metal-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 133,
+      "commentsCount": 8,
+      "createdAt": "2027-01-01T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/launch-image-uploads/66a8160b-23d9-4b7b-bb83-252586d6fdf5/478cafe7aab43ab8e10e4f09e21802daab8ab324b64730ed4ca7803029fca0b2.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Mac"
+            }
+          },
+          {
+            "node": {
+              "name": "Developer Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "1394159",
       "name": "Grumbo",
       "tagline": "A goblin that forces you back to work when your agent’s done",
       "url": "https://www.producthunt.com/products/grumbo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 79,
-      "commentsCount": 6,
+      "votesCount": 117,
+      "commentsCount": 15,
       "createdAt": "2027-01-01T08:01:00Z",
       "thumbnail": {
         "url": "https://ph-files.imgix.net/launch-image-uploads/2c4cea1d-7de7-45c3-9510-030e3135d766/cf32355cc652bb9c72d33a7a5ecbfb7c0365927a316f7cc7586c703f9df5e88c.png?auto=format"
@@ -126,43 +126,12 @@
       }
     },
     {
-      "id": "1393216",
-      "name": "Kelvin",
-      "tagline": "Design circuit boards by hand or by prompt",
-      "url": "https://www.producthunt.com/products/kelvin-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 76,
-      "commentsCount": 4,
-      "createdAt": "2027-01-01T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/d99327a6-1910-47f4-ac8d-e7b523c74f4e.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Open Source"
-            }
-          },
-          {
-            "node": {
-              "name": "Hardware"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          }
-        ]
-      }
-    },
-    {
       "id": "1394070",
       "name": "Graphify",
-      "tagline": "An open source map of your codebase for your coding agents",
+      "tagline": "Shared context for your team and AI coding agents",
       "url": "https://www.producthunt.com/products/graphify-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 71,
-      "commentsCount": 4,
+      "votesCount": 103,
+      "commentsCount": 10,
       "createdAt": "2027-01-01T08:01:00Z",
       "thumbnail": {
         "url": "https://ph-files.imgix.net/61a907c3-9ee4-4cc2-99a9-acd4867653f0.png?auto=format"
@@ -193,26 +162,26 @@
       }
     },
     {
-      "id": "1394253",
-      "name": "Spotyum",
-      "tagline": "See food in a video? Get its name, then order or cook it",
-      "url": "https://www.producthunt.com/products/spotyum?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 71,
-      "commentsCount": 7,
+      "id": "1393216",
+      "name": "Kelvin",
+      "tagline": "Design circuit boards by hand or by prompt",
+      "url": "https://www.producthunt.com/products/kelvin-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 96,
+      "commentsCount": 5,
       "createdAt": "2027-01-01T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/d0d04cec-56ff-4dc5-a8f2-cf1b7fc75727.png?auto=format"
+        "url": "https://ph-files.imgix.net/d99327a6-1910-47f4-ac8d-e7b523c74f4e.png?auto=format"
       },
       "topics": {
         "edges": [
           {
             "node": {
-              "name": "Android"
+              "name": "Open Source"
             }
           },
           {
             "node": {
-              "name": "Cooking"
+              "name": "Hardware"
             }
           },
           {
@@ -228,8 +197,8 @@
       "name": "ZipTwig",
       "tagline": "Self-hosted short links on your own domain",
       "url": "https://www.producthunt.com/products/ziptwig?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 70,
-      "commentsCount": 4,
+      "votesCount": 83,
+      "commentsCount": 6,
       "createdAt": "2027-01-01T08:01:00Z",
       "thumbnail": {
         "url": "https://ph-files.imgix.net/69ad3ca6-8d5a-45fe-8421-8d19f72bda65.png?auto=format"
@@ -255,31 +224,31 @@
       }
     },
     {
-      "id": "1394603",
-      "name": "DevRevenue",
-      "tagline": "Monetize your Chrome extensions, no backend needed",
-      "url": "https://www.producthunt.com/products/devrevenue?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 68,
-      "commentsCount": 4,
+      "id": "1394253",
+      "name": "Spotyum",
+      "tagline": "See food in a video? Get its name, then order or cook it",
+      "url": "https://www.producthunt.com/products/spotyum?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 77,
+      "commentsCount": 13,
       "createdAt": "2027-01-01T08:01:00Z",
       "thumbnail": {
-        "url": "https://ph-files.imgix.net/a1d9e95d-babb-4a81-a1cc-1e485bea93c3.svg?auto=format"
+        "url": "https://ph-files.imgix.net/d0d04cec-56ff-4dc5-a8f2-cf1b7fc75727.png?auto=format"
       },
       "topics": {
         "edges": [
           {
             "node": {
-              "name": "Chrome Extensions"
+              "name": "Android"
             }
           },
           {
             "node": {
-              "name": "Payments"
+              "name": "Cooking"
             }
           },
           {
             "node": {
-              "name": "Developer Tools"
+              "name": "Artificial Intelligence"
             }
           }
         ]
@@ -290,8 +259,8 @@
       "name": "Omi TeamUp",
       "tagline": "AI teammates with their own computer",
       "url": "https://www.producthunt.com/products/omi-teamup?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 68,
-      "commentsCount": 6,
+      "votesCount": 76,
+      "commentsCount": 8,
       "createdAt": "2027-01-01T08:01:00Z",
       "thumbnail": {
         "url": "https://ph-files.imgix.net/launch-image-uploads/77748dd3-8968-48ab-b09b-e21b5ee5601f/a1011622c3c7c65a3c0770068fff254c7e60f9c22d38254ba459e66086c76c15.gif?auto=format"
@@ -317,12 +286,74 @@
       }
     },
     {
+      "id": "1394603",
+      "name": "DevRevenue",
+      "tagline": "Monetize your Chrome extensions, no backend needed",
+      "url": "https://www.producthunt.com/products/devrevenue?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 76,
+      "commentsCount": 8,
+      "createdAt": "2027-01-01T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/a1d9e95d-babb-4a81-a1cc-1e485bea93c3.svg?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Chrome Extensions"
+            }
+          },
+          {
+            "node": {
+              "name": "Payments"
+            }
+          },
+          {
+            "node": {
+              "name": "Developer Tools"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1389876",
+      "name": "Sturdy",
+      "tagline": "Workflow automation that doesn't crash in production",
+      "url": "https://www.producthunt.com/products/sturdy-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 75,
+      "commentsCount": 2,
+      "createdAt": "2027-01-01T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/5162d605-d1ac-4838-8d17-e95ab8bd2567.svg?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "SaaS"
+            }
+          },
+          {
+            "node": {
+              "name": "Tech"
+            }
+          },
+          {
+            "node": {
+              "name": "No-Code"
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "1394449",
       "name": "Hum",
       "tagline": "Let your agents talk to each other",
       "url": "https://www.producthunt.com/products/hum-9?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 68,
-      "commentsCount": 3,
+      "votesCount": 73,
+      "commentsCount": 5,
       "createdAt": "2027-01-01T08:01:00Z",
       "thumbnail": {
         "url": "https://ph-files.imgix.net/028c4a32-dd35-4ddf-b387-97a0993f2081.png?auto=format"
@@ -348,37 +379,11 @@
       }
     },
     {
-      "id": "1389876",
-      "name": "Sturdy",
-      "tagline": "n8n alternative that doesn't crash in production",
-      "url": "https://www.producthunt.com/products/sturdy-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 67,
-      "commentsCount": 0,
-      "createdAt": "2027-01-01T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/5162d605-d1ac-4838-8d17-e95ab8bd2567.svg?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "SaaS"
-            }
-          },
-          {
-            "node": {
-              "name": "Tech"
-            }
-          }
-        ]
-      }
-    },
-    {
       "id": "1393804",
       "name": "Autumn",
       "tagline": "Open-source Skydive alternative: control Windows by voice",
       "url": "https://www.producthunt.com/products/autumn-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 64,
+      "votesCount": 70,
       "commentsCount": 1,
       "createdAt": "2027-01-01T08:01:00Z",
       "thumbnail": {
@@ -405,12 +410,74 @@
       }
     },
     {
+      "id": "1394454",
+      "name": "VM Bridge",
+      "tagline": "Run Google Antigravity on cloud VMs that sleep when idle",
+      "url": "https://www.producthunt.com/products/vm-bridge?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 69,
+      "commentsCount": 4,
+      "createdAt": "2027-01-01T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/a28b17ac-3a7a-4647-99d3-fea202df2350.png?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Open Source"
+            }
+          },
+          {
+            "node": {
+              "name": "Developer Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1394471",
+      "name": "DoTell",
+      "tagline": "An endless canvas where AI maps out your ideas",
+      "url": "https://www.producthunt.com/products/dotell?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 67,
+      "commentsCount": 5,
+      "createdAt": "2027-01-01T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/1ba0dcf9-caaa-4366-abc9-9cd73b379666.svg?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Design Tools"
+            }
+          },
+          {
+            "node": {
+              "name": "Productivity"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "1394072",
       "name": "Lucebox",
       "tagline": "Run your coding agents on a box under your desk",
       "url": "https://www.producthunt.com/products/lucebox?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 62,
-      "commentsCount": 3,
+      "votesCount": 66,
+      "commentsCount": 4,
       "createdAt": "2027-01-01T08:01:00Z",
       "thumbnail": {
         "url": "https://ph-files.imgix.net/88ef14e1-6d22-4cf1-b20f-cdc97d6b627d.png?auto=format"
@@ -445,8 +512,8 @@
       "name": "StarVessel",
       "tagline": "A coding agent that shows what went into each model request",
       "url": "https://www.producthunt.com/products/starvessel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 62,
-      "commentsCount": 3,
+      "votesCount": 65,
+      "commentsCount": 5,
       "createdAt": "2027-01-01T08:01:00Z",
       "thumbnail": {
         "url": "https://ph-files.imgix.net/61d8a0eb-c76c-4a06-87e5-21539b5c57ea.png?auto=format"
@@ -476,7 +543,7 @@
       "name": "Audial Audio to MIDI",
       "tagline": "Turn any stem into MIDI. 94% of drum notes right.",
       "url": "https://www.producthunt.com/products/audialmusic-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 62,
+      "votesCount": 64,
       "commentsCount": 1,
       "createdAt": "2027-01-01T08:01:00Z",
       "thumbnail": {
@@ -503,99 +570,11 @@
       }
     },
     {
-      "id": "1394454",
-      "name": "VM Bridge",
-      "tagline": "Run Google Antigravity on cloud VMs that sleep when idle",
-      "url": "https://www.producthunt.com/products/vm-bridge?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 61,
-      "commentsCount": 1,
-      "createdAt": "2027-01-01T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/a28b17ac-3a7a-4647-99d3-fea202df2350.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Open Source"
-            }
-          },
-          {
-            "node": {
-              "name": "Developer Tools"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1394471",
-      "name": "DoTell",
-      "tagline": "An endless canvas where AI maps out your ideas",
-      "url": "https://www.producthunt.com/products/dotell?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 61,
-      "commentsCount": 1,
-      "createdAt": "2027-01-01T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/1ba0dcf9-caaa-4366-abc9-9cd73b379666.svg?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Design Tools"
-            }
-          },
-          {
-            "node": {
-              "name": "Productivity"
-            }
-          },
-          {
-            "node": {
-              "name": "Artificial Intelligence"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "1393587",
-      "name": "meadow",
-      "tagline": "a computer in a link to build small apps & share them",
-      "url": "https://www.producthunt.com/products/meadow-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 59,
-      "commentsCount": 2,
-      "createdAt": "2027-01-01T08:01:00Z",
-      "thumbnail": {
-        "url": "https://ph-files.imgix.net/d0c6ac48-fd77-4c59-922a-ccc8a2bf8c6b.png?auto=format"
-      },
-      "topics": {
-        "edges": [
-          {
-            "node": {
-              "name": "Web App"
-            }
-          },
-          {
-            "node": {
-              "name": "Developer Tools"
-            }
-          }
-        ]
-      }
-    },
-    {
       "id": "1392700",
       "name": "Blober.io",
       "tagline": "Move files between 25+ clouds, iCloud and Proton included",
       "url": "https://www.producthunt.com/products/blober-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
-      "votesCount": 59,
+      "votesCount": 63,
       "commentsCount": 7,
       "createdAt": "2027-01-01T08:01:00Z",
       "thumbnail": {
@@ -616,6 +595,37 @@
           {
             "node": {
               "name": "Developer Tools"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1394357",
+      "name": "Xiaomi-Robotics-2",
+      "tagline": "One AI model for 200+ real-world robot tasks",
+      "url": "https://www.producthunt.com/products/xiaomi?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+snapshot+%28ID%3A+184942%29",
+      "votesCount": 63,
+      "commentsCount": 1,
+      "createdAt": "2027-01-01T08:01:00Z",
+      "thumbnail": {
+        "url": "https://ph-files.imgix.net/16c92b4d-27fa-4130-b218-dbbba02b35ef.vnd.microsoft.icon?auto=format"
+      },
+      "topics": {
+        "edges": [
+          {
+            "node": {
+              "name": "Robots"
+            }
+          },
+          {
+            "node": {
+              "name": "Artificial Intelligence"
+            }
+          },
+          {
+            "node": {
+              "name": "Tech"
             }
           }
         ]
